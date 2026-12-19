@@ -2,6 +2,7 @@ name: agent-probe-3376
 on:
   push:
     branches: [agent-probe-3376]
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
